@@ -40,9 +40,9 @@ These colors are used for backgrounds and UI elements:
 
 | Name | Hex | Usage |
 |------|-----|-------|
-| Nord 4 | `#D8DEE9` | Selection background |
-| Nord 5 | `#E5E9F0` | ANSI white |
-| Nord 6 | `#ECEFF4` | Main background |
+| Nord 5 | `#E5E9F0` | Main background, tab bar |
+| — | `#C8D0DA` | Selection background |
+| Nord 6 | `#ECEFF4` | Active tab text |
 
 ### Text Colors (Nord Polar Night)
 
@@ -54,22 +54,22 @@ These colors are used for backgrounds and UI elements:
 
 ### Accent Colors Comparison
 
-The original Nord accent colors are designed for dark backgrounds. For the light theme, we darkened the "regular" ANSI slots significantly to ensure proper contrast and readability, while the "bright" ANSI slots keep the original, more vivid Nord tones — matching the convention used in the [VS Code](https://github.com/nord-light/vscode) and [JetBrains](https://github.com/nord-light/jetbrains) ports.
+The original Nord accent colors are designed for dark backgrounds. For the light theme, we darkened the ANSI slots significantly to ensure proper contrast and readability. Each "bright" slot matches its regular counterpart: on a light background the original vivid Nord tones would be unreadable as foreground text, so brightness can't be used to differentiate them (the same reasoning behind Solarized Light and GitHub Light repurposing these slots). White/bright white become a mid gray (`#5F6A7E`) for the same reason; bright black stays `#4C566A`, lighter than black, preserving the usual "dim text" role. The accent values match the [VS Code](https://github.com/nord-light/vscode) and [JetBrains](https://github.com/nord-light/jetbrains) ports.
 
 | Element | Original Nord | Nord Light | Description |
 |---------|---------------|------------|-------------|
-| Functions / cyan | `#88C0D0` (nord8) | `#0D7D8C` | Regular cyan |
+| Functions / cyan | `#88C0D0` (nord8) | `#0C7482` | Regular cyan |
 | Tags / blue | `#5E81AC` (nord10) | `#3B5E85` | Regular blue |
-| Strings / green | `#A3BE8C` (nord14) | `#6B8B4F` | Regular green |
-| Numbers / magenta | `#B48EAD` (nord15) | `#8B5E84` | Regular magenta |
-| Constants / yellow | `#EBCB8B` (nord13) | `#B8941E` | Regular yellow |
-| Errors / red | `#BF616A` (nord11) | `#BF616A` | Regular + bright red (unchanged) |
+| Strings / green | `#A3BE8C` (nord14) | `#577140` | Regular green |
+| Numbers / magenta | `#B48EAD` (nord15) | `#865B7F` | Regular magenta |
+| Constants / yellow | `#EBCB8B` (nord13) | `#7F6614` | Regular yellow |
+| Errors / red | `#BF616A` (nord11) | `#AE4750` | Regular + bright red, darkened for contrast |
 
 ### Color Rationale
 
 - **Darkening factor:** ~25-40% darker than original Nord colors
 - **Saturation:** Maintained or slightly increased for vibrancy
-- **Contrast ratio:** All colors meet WCAG AA standards against `#ECEFF4` background
+- **Contrast ratio:** Verified by calculation (WCAG relative luminance). Text colors (`#2E3440`/`#3B4252`/`#4C566A`) exceed 6:1 against every background. Accent colors and the muted gray meet >=4.5:1 (WCAG AA) against both the `#E5E9F0` and `#ECEFF4` backgrounds.
 
 ## Credits
 
