@@ -74,8 +74,14 @@ The original Nord accent colors are designed for dark backgrounds. For the light
 ## Credits
 
 - Based on [Nord Theme](https://www.nordtheme.com/) by [Sven Greb](https://github.com/svengreb)
-- JetBrains version: [nord-light/jetbrains](https://github.com/nord-light/jetbrains)
-- Visual Studio Code version: [nord-light/vscode](https://github.com/nord-light/vscode)
+
+## Other Nord Light Ports
+
+- [JetBrains IDEs](https://github.com/nord-light/jetbrains)
+- [Neovim](https://github.com/nord-light/neovim)
+- [tmux](https://github.com/nord-light/tmux)
+- [Visual Studio Code](https://github.com/nord-light/vscode)
+- [Zellij](https://github.com/nord-light/zellij)
 
 ## License
 
