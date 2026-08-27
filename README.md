@@ -79,6 +79,7 @@ The original Nord accent colors are designed for dark backgrounds. For the light
 
 - [JetBrains IDEs](https://github.com/nord-light/jetbrains)
 - [Neovim](https://github.com/nord-light/neovim)
+- [Omarchy](https://github.com/nord-light/omarchy-nord-light-theme)
 - [tmux](https://github.com/nord-light/tmux)
 - [Visual Studio Code](https://github.com/nord-light/vscode)
 - [Zellij](https://github.com/nord-light/zellij)
